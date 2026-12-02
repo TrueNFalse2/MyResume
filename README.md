@@ -1,38 +1,39 @@
-<div dir="rtl">
+# 👋 ליאור רימון — קורות חיים ופורטפוליו
 
-# 👋 ליאור רימון | קורות חיים ופורטפוליו
+אתר אישי המציג את הניסיון, הלימודים, התעודות והפרויקטים שלי בתחומי ה־IT ואבטחת הסייבר.
 
-**אתר אישי המציג את הניסיון, הלימודים והפרויקטים שלי בעולמות ה־IT ואבטחת הסייבר.**
-
-🔗 **[לצפייה באתר](https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/)**
+🌐 **[צפייה באתר](https://truenfalse2.github.io/MyResume/)**
 
 ---
 
-## 📌 על האתר
+## 📸 תמונות מהאתר
 
-האתר מרכז במקום אחד מידע עליי, קורות החיים שלי, תעודות ופרויקטים. הוא מציג את הדרך המקצועית שלי ואת התחומים שבהם אני רוצה להתפתח.
+### About Me
+![עמוד About Me](AboutMe.png)
 
-## 🧭 מה תמצאו באתר?
+### Projects
+![עמוד הפרויקטים](Projects.png)
 
-| אזור | מה מופיע בו |
+### Certificates
+![עמוד התעודות](Certificates.png)
+
+### Companies
+![עמוד החברות](Companies.png)
+
+### Contact
+![עמוד יצירת הקשר](Contact.png)
+
+---
+
+## 🧭 מה מופיע באתר?
+
+| אזור | תוכן |
 |---|---|
 | **About** | היכרות קצרה ותחומי עניין |
 | **Resume** | השכלה, ניסיון וכישורים |
 | **Portfolio** | פרויקטים נבחרים |
 | **Certificates** | תעודות והכשרות |
 | **Contact** | פרטי יצירת קשר |
-
-## 🖼️ תמונות מהפרויקט
-
-> הוסיפו את צילומי המסך לתיקייה `screenshots` ועדכנו את שמות הקבצים בקישורים, במידת הצורך.
-
-| עמוד ראשי | תיק עבודות |
-|---|---|
-| ![העמוד הראשי](screenshots/home.png) | ![עמוד תיק העבודות](screenshots/portfolio.png) |
-
-| תעודות | יצירת קשר |
-|---|---|
-| ![עמוד התעודות](screenshots/certificates.png) | ![עמוד יצירת הקשר](screenshots/contact.png) |
 
 ## 💻 פרויקטים נבחרים
 
@@ -43,21 +44,17 @@
 - **FinalVizu** — ניתוח נתונים
 - **Love Letter** — פרויקט Full Stack
 
-## 📁 מבנה הפרויקט
+## 📁 מבנה הקבצים
 
 ```text
-project/
-├── index.html
+MyResume/
 ├── assets/
-│   ├── css/
-│   │   └── style.css
-│   ├── js/
-│   │   └── script.js
-│   └── images/
-├── screenshots/
-│   ├── home.png
-│   ├── portfolio.png
-│   ├── certificates.png
-│   └── contact.png
+├── website-demo-image/
+├── AboutMe.png
+├── Certificates.png
+├── Companies.png
+├── Contact.png
+├── Projects.png
+├── index.html
 ├── LICENSE
 └── README.md
